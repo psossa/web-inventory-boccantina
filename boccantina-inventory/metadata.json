@@ -1,0 +1,6 @@
+{
+  "name": "Boccantina Inventory",
+  "description": "Weekly inventory tracking, real-time supply ordering, and expenditure reporting panel for Boccantina wine cantina.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
